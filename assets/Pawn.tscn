@@ -1,0 +1,27 @@
+[gd_scene load_steps=3 format=3 uid="uid://ocq5421u8ko0"]
+
+[ext_resource type="Script" uid="uid://be4ms1q2dqrsp" path="res://scripts/pawn.gd" id="1_1qp8c"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_sdpr6"]
+radius = 0.2
+height = 1.0
+
+[node name="Pawn" type="Node3D"]
+script = ExtResource("1_1qp8c")
+
+[node name="Model" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("CapsuleMesh_sdpr6")
+
+[node name="Name3D" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2227603, 0)
+pixel_size = 0.01
+text = "P1"
+
+[node name="StepsLabel3D" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7855223, 0)
+visible = false
+modulate = Color(0.75397605, 0.6469028, 0.3065604, 1)
+text = "0"
+font_size = 80
+outline_size = 40

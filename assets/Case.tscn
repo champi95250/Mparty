@@ -1,0 +1,34 @@
+[gd_scene load_steps=6 format=3 uid="uid://b5o08vifno85b"]
+
+[ext_resource type="Script" uid="uid://bfj1dx6cxb5s1" path="res://scripts/Case.gd" id="1_jw738"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hbifp"]
+albedo_color = Color(0.2, 0.6, 1, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_bw3vb"]
+lightmap_size_hint = Vector2i(17, 9)
+top_radius = 0.4
+height = 0.05
+radial_segments = 12
+rings = 2
+cap_bottom = false
+
+[sub_resource type="BoxMesh" id="BoxMesh_jw738"]
+size = Vector3(1.5, 0.1, 1.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jw738"]
+albedo_color = Color(0.17712721, 0.24113572, 0.0771618, 1)
+
+[node name="Board" type="Node3D"]
+script = ExtResource("1_jw738")
+mesh_path = NodePath("mdl_case")
+
+[node name="mdl_case" type="MeshInstance3D" parent="."]
+material_override = SubResource("StandardMaterial3D_hbifp")
+mesh = SubResource("CylinderMesh_bw3vb")
+skeleton = NodePath("")
+
+[node name="floor" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00637877, -0.09404081, 0.004040718)
+mesh = SubResource("BoxMesh_jw738")
+surface_material_override/0 = SubResource("StandardMaterial3D_jw738")
