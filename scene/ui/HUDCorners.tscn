@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://c5gsm7n5k8luo"]
+
+[ext_resource type="Script" uid="uid://dx5mvoi8ryil1" path="res://script/ui/HUDCorners.gd" id="1_8wdfd"]
+
+[node name="HudCorners" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_8wdfd")

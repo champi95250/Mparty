@@ -1,0 +1,104 @@
+[gd_scene load_steps=8 format=3 uid="uid://yoph8vjjimti"]
+
+[ext_resource type="Script" uid="uid://bfyujaj1qsi76" path="res://script/Ui/PlayerBoard.gd" id="1_ieo2b"]
+[ext_resource type="Texture2D" uid="uid://cji8cgr7x2i72" path="res://asset/materials/2D/ui_party_playerboard.png" id="1_utkjm"]
+[ext_resource type="Texture2D" uid="uid://dlu0qwrfrv7fw" path="res://asset/materials/2D/ui_ring.png" id="2_ieo2b"]
+[ext_resource type="Texture2D" uid="uid://bij42rqs6p6km" path="res://asset/materials/2D/ui_1.png" id="3_2k4q7"]
+[ext_resource type="Texture2D" uid="uid://2cqxdrdvmj0g" path="res://asset/materials/2D/ui_star.png" id="4_vh5f3"]
+[ext_resource type="Texture2D" uid="uid://6v0aa4oxsdmq" path="res://asset/materials/2D/ui_piece.png" id="5_4wpdb"]
+
+[sub_resource type="FontFile" id="FontFile_2u1hd"]
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
+cache/0/22/0/ascent = 0.0
+cache/0/22/0/descent = 0.0
+cache/0/22/0/underline_position = 0.0
+cache/0/22/0/underline_thickness = 0.0
+cache/0/22/0/scale = 1.0
+cache/0/33/0/ascent = 0.0
+cache/0/33/0/descent = 0.0
+cache/0/33/0/underline_position = 0.0
+cache/0/33/0/underline_thickness = 0.0
+cache/0/33/0/scale = 1.0
+cache/0/30/0/ascent = 0.0
+cache/0/30/0/descent = 0.0
+cache/0/30/0/underline_position = 0.0
+cache/0/30/0/underline_thickness = 0.0
+cache/0/30/0/scale = 1.0
+cache/0/32/0/ascent = 0.0
+cache/0/32/0/descent = 0.0
+cache/0/32/0/underline_position = 0.0
+cache/0/32/0/underline_thickness = 0.0
+cache/0/32/0/scale = 1.0
+
+[node name="PlayerBoard" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 796.0
+offset_bottom = 377.0
+script = ExtResource("1_ieo2b")
+
+[node name="Bar" type="NinePatchRect" parent="."]
+layout_mode = 0
+offset_right = 796.0
+offset_bottom = 377.0
+texture = ExtResource("1_utkjm")
+
+[node name="AvatarRing" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_ieo2b")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 101.0
+offset_top = 116.0
+offset_right = 247.0
+offset_bottom = 262.0
+texture = ExtResource("3_2k4q7")
+
+[node name="Stars" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 450.0
+offset_top = 136.0
+offset_right = 553.0
+offset_bottom = 182.0
+
+[node name="StarIcon" type="TextureRect" parent="Stars"]
+layout_mode = 2
+texture = ExtResource("4_vh5f3")
+
+[node name="StarLabel" type="Label" parent="Stars"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.30980393)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_fonts/font = SubResource("FontFile_2u1hd")
+theme_override_font_sizes/font_size = 32
+text = "X10"
+
+[node name="Coins" type="HBoxContainer" parent="."]
+layout_mode = 0
+offset_left = 450.0
+offset_top = 190.0
+offset_right = 571.0
+offset_bottom = 236.0
+
+[node name="CoinIcon" type="TextureRect" parent="Coins"]
+layout_mode = 2
+texture = ExtResource("5_4wpdb")
+
+[node name="CoinLabel" type="Label" parent="Coins"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.30980393)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 3
+theme_override_fonts/font = SubResource("FontFile_2u1hd")
+theme_override_font_sizes/font_size = 32
+text = "X100"

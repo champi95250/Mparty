@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://c3i62tl30kanw"]
+
+[ext_resource type="PackedScene" uid="uid://duh5gt7xxh3vq" path="res://scene/Chara/MiniActor.tscn" id="1_6n1uo"]
+
+[node name="DebugMinigame" type="Node3D"]
+
+[node name="MiniActor" parent="." instance=ExtResource("1_6n1uo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8330973, -1.1920929e-07, -0.006766796)
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.93307287, 0.35968742, 0, -0.35968742, 0.93307287, 0, 6.4085283, 8.675469)

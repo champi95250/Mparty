@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://b82mcyqn0mmky"]
+
+[ext_resource type="Script" uid="uid://bekd3gfyi80je" path="res://script/InputDebugPanel.gd" id="1_yb7n6"]
+
+[node name="InputDebugPanel" type="Node2D"]
+script = ExtResource("1_yb7n6")

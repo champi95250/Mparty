@@ -1,0 +1,16 @@
+[gd_scene load_steps=7 format=3 uid="uid://c4mvbpj07kpd6"]
+
+[ext_resource type="PackedScene" uid="uid://ycf62sobr1t1" path="res://asset/model/chara/chara.glb" id="1_x5lr8"]
+[ext_resource type="Script" uid="uid://dck1oed6nk4ok" path="res://script/chara_base.gd" id="2_bnn5g"]
+[ext_resource type="Material" uid="uid://chx4kpg5svtgy" path="res://asset/materials/model/chara/chara_1.tres" id="3_u1jva"]
+[ext_resource type="Material" uid="uid://ci6ngao6we7i" path="res://asset/materials/model/chara/chara_2.tres" id="4_qbjuw"]
+[ext_resource type="Material" uid="uid://btu1bvsehf2yg" path="res://asset/materials/model/chara/chara_3.tres" id="5_u8k6e"]
+[ext_resource type="Material" uid="uid://drfh2raneiqay" path="res://asset/materials/model/chara/chara_4.tres" id="6_0lxtq"]
+
+[node name="chara" instance=ExtResource("1_x5lr8")]
+script = ExtResource("2_bnn5g")
+skins = Array[Material]([ExtResource("3_u1jva"), ExtResource("4_qbjuw"), ExtResource("5_u8k6e"), ExtResource("6_0lxtq")])
+mesh_paths = Array[NodePath]([NodePath("Armature/Skeleton3D/Corps"), NodePath("Armature/Skeleton3D/Head_001")])
+
+[node name="Corps" parent="Armature/Skeleton3D" index="0"]
+surface_material_override/0 = ExtResource("3_u1jva")

@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://duh5gt7xxh3vq"]
+
+[ext_resource type="Script" uid="uid://cxijq2lotu28c" path="res://script/Actor/MiniActor.gd" id="1_dvwxh"]
+[ext_resource type="PackedScene" uid="uid://c4mvbpj07kpd6" path="res://scene/Chara/CharaBase.tscn" id="1_j8ffw"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_dvwxh"]
+radius = 0.74365234
+height = 4.7070923
+
+[node name="MiniActor" type="CharacterBody3D"]
+script = ExtResource("1_dvwxh")
+
+[node name="Chara" parent="." instance=ExtResource("1_j8ffw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05047953, 0, 0.046172142)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3622131, 0)
+shape = SubResource("CapsuleShape3D_dvwxh")

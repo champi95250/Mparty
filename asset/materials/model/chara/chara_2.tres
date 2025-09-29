@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://ci6ngao6we7i"]
+
+[ext_resource type="Texture2D" uid="uid://c7608qvmhcxgf" path="res://asset/materials/model/chara/chara_tex_chara_2.png" id="1_rnnwd"]
+
+[resource]
+cull_mode = 2
+vertex_color_use_as_albedo = true
+albedo_color = Color(0, 0, 0, 1)
+metallic = 1.0
+emission_enabled = true
+emission_texture = ExtResource("1_rnnwd")
